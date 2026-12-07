@@ -37,7 +37,7 @@
     "@aws-sdk/client-sqs": "^3.1183.0",
     "@aws-sdk/client-ssm": "^3.1183.0",
     "@aws-sdk/lib-dynamodb": "^3.1183.0",
-    "@aws-sdk/lib-storage": "^3.1183.0",
+    "@aws-sdk/lib-storage": "^3.1184.0",
     "@google/genai": "^2.32.0",
     "@vendia/serverless-express": "^4.12.6",
     "awilix": "^14.0.1",
