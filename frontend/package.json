@@ -17,7 +17,7 @@
     "lint:write": "biome lint --write"
   },
   "dependencies": {
-    "@assistant-ui/react": "^0.15.38",
+    "@assistant-ui/react": "^0.15.40",
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
     "@mui/icons-material": "^7.3.11",
@@ -37,9 +37,9 @@
     "@biomejs/biome": "2.5.15",
     "@testing-library/jest-dom": "^5.17.0",
     "@testing-library/react": "^16.3.3",
-    "@testing-library/user-event": "^14.6.14",
+    "@testing-library/user-event": "^14.6.15",
     "@types/jest": "^27.5.2",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/react": "^18.3.32",
     "@types/react-dom": "^18.3.7",
     "@types/uuid": "^11.0.0",
@@ -47,7 +47,7 @@
     "http-proxy-middleware": "^3.0.11",
     "jsdom": "^26.1.0",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "vitest": "^5.1.2"
   },
   "browserslist": {
